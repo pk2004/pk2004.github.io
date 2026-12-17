@@ -32,7 +32,8 @@
         { "name": "Rectangle", "kind": "Window manager", "icon": "grid", "url": "https://rectangleapp.com", "note": "This is a great window manager type app - includes a nice ToDo feature.", "image": "rectangle.jpg", "fit": "contain" },
         { "name": "Reflect Open", "kind": "Notes", "icon": "notes", "url": "https://reflect.app", "note": "Recently moved to this from Roam Research.", "image": "reflect.png", "fit": "contain" },
         { "name": "Visual Studio Code", "kind": "Code editor", "icon": "code", "image": "vscode.webp", "fit": "contain" },
-        { "name": "Mole", "kind": "Mac cleaner", "icon": "sparkles", "url": "https://github.com/tw93/Mole" }
+        { "name": "Rex", "kind": "Terminal", "icon": "code", "url": "https://www.superlogical.com/rex", "note": "The new terminal from Superlogical, the makers of Ghostty.", "image": "rex.png", "fit": "contain" },
+        { "name": "Mole", "kind": "Mac cleaner", "icon": "sparkles", "url": "https://github.com/tw93/Mole", "image": "mole.png", "fit": "contain", "credit": "tw93/Mole", "license": "GPL-3.0", "source": "https://github.com/tw93/Mole/blob/main/plugins/mole/.claude-plugin/icon.png" }
       ]
     }
   ]
